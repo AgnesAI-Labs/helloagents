@@ -1,0 +1,50 @@
+{
+  "name": "helloagents",
+  "version": "3.1.9",
+  "description": "HelloAGENTS 工作流技能包：为 AGH 提供 14 个按任务激活的质量技能、命令式工作流入口（ask/auto/plan/build/qa/prd/init/commit 等）与项目知识库规范。",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "HelloWind",
+  "homepage": "https://github.com/hellowind777/helloagents",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hellowind777/helloagents.git"
+  },
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "id": "ext:helloagents/main",
+        "inject": [
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "HelloAGENTS 工作流",
+          "summary": "14 个质量技能 + 命令式工作流入口，按任务阶段激活。",
+          "description": "HelloAGENTS 工作流技能包：路由、规划、实现、质量闭环与知识库规范，按当前任务阶段按需加载。",
+          "locales": {
+            "zh-CN": {
+              "displayName": "HelloAGENTS 工作流",
+              "summary": "14 个质量技能 + 命令式工作流入口，按任务阶段激活。",
+              "description": "HelloAGENTS 工作流技能包：路由、规划、实现、质量闭环与知识库规范，按当前任务阶段按需加载。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "skills"
+    ]
+  }
+}

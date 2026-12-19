@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "helloagents",
+  "version": "3.1.9",
+  "canonicalId": "npm:helloagents@3.1.9",
+  "originRepo": "hellowind777/helloagents",
+  "sourceDigest": "sha256:0e31fb2979057991cdb983ba71a0204a17c36189848f6f9d3aa3a022eaf21b6e",
+  "candidateDigest": "sha256:c07fa434cb0f92bdfce27b1d9b7b7bb28dabf75c59540289940f8cf5b3f33757",
+  "updatedAt": "2026-12-19T03:11:14.380Z"
+}
